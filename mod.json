@@ -1,0 +1,9 @@
+{
+  "geode": "5.0.0",
+  "version": "1.0.0",
+  "id": "deinname.autodecorator_ai",
+  "name": "AI Auto Decorator",
+  "developer": "DeinName",
+  "description": "Dekoriert Levels per KI anhand eines eingegebenen Styles.",
+  "tags": ["editor", "enhancement"]
+}
